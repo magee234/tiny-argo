@@ -137,7 +137,10 @@ Railway 有**两种入口**，可以同时开、互为备用：
    - **HTTP 域名** → 端口填 `3000`（**不是 8080**）→ 域名回填 `TLS_DOMAIN`
 5. 重新部署，日志里会出现两条链接，`NODE-TLS:` 那条通常更快
 
-<img width="940" height="286" alt="image" src="https://github.com/user-attachments/assets/6c92ca6a-c075-45e8-a89c-930f601dc295" />
+<img width="913" height="303" alt="image" src="https://github.com/user-attachments/assets/9e976734-48fc-4297-b235-8ce35746ce75" />
+<img width="763" height="614" alt="image" src="https://github.com/user-attachments/assets/0b76a039-d4da-4db7-bec6-e1d7296a2e16" />
+
+
 
 **踩坑清单**
 
