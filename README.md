@@ -6,20 +6,6 @@
 专为按内存计费的平台设计：能省的内存全靠**砍进程**——本镜像只跑一个 sing-box，
 不跑 cloudflared、不跑 shell、不跑任何解释器。
 
-## 体积（GHCR 实测，非估算）
-
-| tag | amd64 | arm64 | 层数 |
-|---|---|---|---|
-| `latest` / `direct` | **11.666 MB**（压缩拉取） / 30.03 MB（落盘） | 10.871 MB | 4 |
-
-逐层（amd64，pull / disk）：
-
-| 层 | pull | disk |
-|---|---|---|
-| sing-box 1.9.5 | 10.938 MB | 28.875 MB |
-| busybox.static | 0.626 MB | 0.980 MB |
-| ca-certificates | 0.100 MB | 0.174 MB |
-| entrypoint.sh | 0.002 MB | 0.005 MB |
 
 对比参照：
 
